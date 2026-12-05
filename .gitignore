@@ -1,0 +1,31 @@
+# Local Claude context, never commit
+CLAUDE.md
+CLAUDE-HISTORY.md
+.claude/
+
+# Secrets, by content class
+.env
+.env.*
+!.env.example
+credentials.*
+*.key
+*.pem
+*.bak
+*.har
+
+# Dependencies, builds, caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

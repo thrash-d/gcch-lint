@@ -1,0 +1,17 @@
+{
+  "minTokens": 70,
+  "minLines": 8,
+  "format": ["python", "javascript", "typescript", "jsx", "tsx", "powershell", "gdscript"],
+  "ignore": [
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/build/**",
+    "**/static/**",
+    "**/.devkit/**",
+    "**/addons/**",
+    "**/.godot/**",
+    "**/*.min.js",
+    "**/package-lock.json"
+  ],
+  "reporters": ["console"]
+}
